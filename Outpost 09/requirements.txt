@@ -1,0 +1,14 @@
+pygame==2.5.2
+
+# Game Features:
+# - LAN Multiplayer (host/join via local network)
+# - 8 Unique Roles with Special Abilities
+# - Character Customization (10 colors, 9 hats)
+# - Kill Animations (snap, gun, knife, gunshot)
+# - Vent System with Disable Mechanic
+# - Task System for Crewmates
+# - Trap Placement for Trapper Role
+# - 14 Unique Rooms in Space Outpost
+# - Role Reveal Animations
+# - Kid-Appropriate Violence (No Gore)
+
